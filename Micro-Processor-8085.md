@@ -1,3 +1,7 @@
+
+
+Reduced Instruction set of 8085
+
 |Instruction|Read it as|Opcode|Function|
 |-----------|----------|------|--------|
 |ADD A|Add A|87|Add|
