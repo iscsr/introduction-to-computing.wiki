@@ -1,18 +1,26 @@
 
-### Course Outline 
-Module 1: How computers work
+# Course Outline 
+## Module 1: How Computers Work
 1. Inside a Computer
-* clock. 
+1. "C" at Glance
+1. Number Systems
 1. Machine code
-1. Programming in Assembly, 8085 simulator (http://www.oshonsoft.com/8085.html)
-1. Programming in C
+1. Programming in Assembly using 8085 microprocessor
+1. Basics of C programming
 
 
-Computing Applications
+## Module 2: Computing Applications
 
-1. Cryptography > Hash a string, 1 bit xor using assembly
-1. Networking basics > TCP communication in C
-1. Operating System  > Shared resouces > Locks
-1. File system
-2. 
+* Cryptography 
+     * Hash a string, 1 bit xor using assembly
+* Networking basics 
+     * TCP communication in C
+* Operating System 
+     * Shared resources 
+     * Locks
+* File systems 
+* Databases 
+
+## Module 3. Final Project
+ 
 
