@@ -3,7 +3,7 @@ It has the following configuration
 
 * 16-bit address bus, which can address upto 64KB of Memory
 * 8 bit Accumulator: A 
-* Six 8-bit registers: BC, DE, HL
+* Six 8-bit registers: B,C,D,E,H and L
 * A 16-bit program counter (PC)
 * A 16-bit stack pointer (SP)
 
