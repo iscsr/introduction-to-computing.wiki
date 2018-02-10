@@ -25,8 +25,8 @@ Reduced Instruction set of 8085
 Fetch-Decode-Execute Cycle:
 
 
-1. Instruction at address given by IP is loaded in to Instruction Register
-1. IP is incremented by 1/2/3 based on length of the instruction , ie. 1 byte. +1, 2 byte = +2, 3 = +3
+1. Instruction at address given by PC is loaded in to Instruction Register
+1. PC is incremented by 1/2/3 based on length of the instruction , ie. 1 byte. +1, 2 byte = +2, 3 = +3
 1. Decode the instruction
 1. If this is an indirect addressing or memory operation, load the data in the register.
 1. Execute the decoded Instruction.
