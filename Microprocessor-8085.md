@@ -10,17 +10,17 @@ It has the following configuration
 
 Reduced Instruction set of 8085
 
-|Instruction|Read it as|Opcode|Function|
-|-----------|----------|------|--------|
-|ADD A|Add A|87|Add|
-|HLT|Halt|76|Halt|
-|LDA <Address>|Load Address|3A|Load into Accumulator value stored at Address|
-|ADD B|Add B|80|Add A+B => A|
-|CMP A|Compare A|BF|Compare A with A|
-|CMP B|Compare B|B8|Compare B with A|
-|JMP <Label>|Jump to label|C3|Jump to Label|
-|MOV A, B|Move B to A|78|Move contents of B => A|
-|MOV B,A|Move A to B|47|Move contents of A => B|
+|Instruction|#Bytes|Read it as|Opcode|Function|
+|-----------|-----------|----------|------|--------|
+|ADD A|1|Add A|87|Add|
+|HLT|1|Halt|76|Halt|
+|ADD B|1|Add B|80|Add A+B => A|
+|CMP B|1|Compare B|B8|Compare B with A|
+|JMP <Label>|3|Jump to label|C3|Jump to Label|
+|MOV A,B|1|Move B to A|78|Move contents of B => A|
+|MOV B,A|1|Move A to B|47|Move contents of A => B|
+|IN Port|2|Load A with value at Port|DB|Port => A|
+|OUT Port|2|Store the value in A at Port|D3|A => Port|    
 
 Fetch-Decode-Execute Cycle:
 
